@@ -1,0 +1,71 @@
+{
+ "strata": {
+  "n": 120,
+  "median_size": 640,
+  "min_size": 1
+ },
+ "dependence": {
+  "original": {
+   "medications_vs_length_of_stay": 0.464,
+   "medications_vs_diagnoses": 0.262,
+   "lab_procedures_vs_length_of_stay": 0.32,
+   "medications_vs_baseline_risk": 0.166,
+   "hba1c_recorded_vs_baseline_risk": -0.052,
+   "medications_vs_outcome": 0.041
+  },
+  "shuffled": {
+   "medications_vs_length_of_stay": -0.001,
+   "medications_vs_diagnoses": 0.001,
+   "lab_procedures_vs_length_of_stay": -0.001,
+   "medications_vs_baseline_risk": -0.0,
+   "hba1c_recorded_vs_baseline_risk": 0.001,
+   "medications_vs_outcome": -0.002
+  },
+  "conditional": {
+   "medications_vs_length_of_stay": 0.434,
+   "medications_vs_diagnoses": 0.247,
+   "lab_procedures_vs_length_of_stay": 0.299,
+   "medications_vs_baseline_risk": 0.163,
+   "hba1c_recorded_vs_baseline_risk": -0.052,
+   "medications_vs_outcome": 0.037
+  }
+ },
+ "test": {
+  "patients": 10499,
+  "patients_2plus": 2482,
+  "pct_patients_2plus": 23.6,
+  "pct_encounters_from_2plus": 46.4
+ },
+ "cohort": {
+  "rate_multi": 19.8,
+  "rate_single": 4.3
+ },
+ "first_encounter": {
+  "train_n": 48990,
+  "train_events": 4389,
+  "test_n": 10499,
+  "test_events": 977,
+  "test_rate": 9.31
+ },
+ "LR": {
+  "D_list_patients": 999,
+  "patients_2plus_slots": 238,
+  "slots_held_by_them": 734,
+  "pct_slots_held_by_them": 49.1,
+  "max_slots": 19
+ },
+ "RF": {
+  "D_list_patients": 939,
+  "patients_2plus_slots": 248,
+  "slots_held_by_them": 804,
+  "pct_slots_held_by_them": 53.8,
+  "max_slots": 21
+ },
+ "XGB": {
+  "D_list_patients": 943,
+  "patients_2plus_slots": 245,
+  "slots_held_by_them": 797,
+  "pct_slots_held_by_them": 53.3,
+  "max_slots": 23
+ }
+}
